@@ -47,7 +47,7 @@ button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
 <script>
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const DEF=()=>({biz:"Waffle Tub Booth",prod:"Waffle Tub",cur:"RM",qty:200,size:100,waste:5,mode:"ready",mA:"Ready-made premix",mB:"Own recipe flour",
+const DEF=()=>({biz:"Wafflicious",prod:"Waffle Tub",cur:"RM",qty:200,size:100,waste:5,mode:"ready",mA:"Ready-made premix",mB:"Own recipe flour",
 cat:[["premix","Ready-made waffle premix","g",1000,14],["flour","Plain flour","g",1000,3.5],["sugar","Sugar","g",1000,3.2],["bp","Baking powder","g",500,9],["salt","Salt","g",500,1.5],["egg","Eggs","pcs",30,13],["milk","Fresh milk","ml",1000,8],["butter","Butter","g",500,18],["van","Vanilla essence","ml",100,12],["choc","Choc hazelnut spread","g",750,30],["bisp","Biscoff spread","g",400,16],["bisc","Crushed biscuits","g",500,12],["straw","Fresh strawberries","g",500,16],["cream","Whipping cream","ml",1000,15],["icing","Icing sugar","g",1000,5],["drz","Chocolate drizzle","g",600,14],["tub","Tub + lid","sets",50,25],["fork","Fork + napkin + sticker","sets",100,12]].map(a=>({id:a[0],name:a[1],unit:a[2],pack:a[3],price:a[4]})),
 ready:[["premix",60],["egg",.5],["milk",55],["butter",8]].map(a=>({id:a[0],q:a[1]})),
 own:[["flour",45],["sugar",8],["bp",3],["salt",.5],["egg",.5],["milk",55],["butter",10],["van",.5]].map(a=>({id:a[0],q:a[1]})),
